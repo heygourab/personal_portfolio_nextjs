@@ -12,7 +12,7 @@ export default function MainLayout({
       initial={{ opacity: 0, filter: "blur(12px)" }}
       animate={{ opacity: 1, filter: "blur(0px)" }}
       transition={{ duration: 0.35, ease: "easeInOut" }}
-      className="mx-auto flex min-h-screen w-full max-w-[84ch] flex-col justify-between"
+      className="mx-auto flex border-l border-r border-dashed border-neutral-300 min-h-screen w-full max-w-[86ch] flex-col justify-between"
     >
       <AnimatedPageTransition>{children}</AnimatedPageTransition>
       <FooterWrapper />

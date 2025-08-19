@@ -9,7 +9,8 @@ export default function Intro() {
       >
         Gourab S. — I Design, I Develop,{" "}
         <RoughNotation
-          type="highlight"
+          type="underline"
+          strokeWidth={2}
           color="#fd510d"
           show={true}
           animationDelay={650}

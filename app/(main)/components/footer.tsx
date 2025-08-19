@@ -3,7 +3,7 @@ import { ArrowUpRightIcon } from "@heroicons/react/24/solid";
 export default function Footer() {
   return (
     <footer
-      className="mt-12 flex flex-col items-start space-y-2 pb-8 text-base md:flex-row md:justify-center md:space-x-12"
+      className="mt-12 py-4 px-4 border-t border-dashed border-neutral-300 flex flex-col items-start space-y-2 pb-8 text-base md:flex-row md:justify-center md:space-x-12"
       aria-label="Site Footer"
     >
       <div>

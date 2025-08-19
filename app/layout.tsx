@@ -48,7 +48,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${generalSan.className} antialiased`}>
-        <div className="flex min-h-screen flex-col justify-between p-8 pt-0 md:pt-8">
+        <div className="flex min-h-screen flex-col justify-between">
           {children}
         </div>
         <Analytics />

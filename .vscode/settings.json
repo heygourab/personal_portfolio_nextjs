@@ -1,3 +1,6 @@
 {
-  "cSpell.words": ["Zodiak"]
+  "cSpell.words": [
+    "Zodiak"
+  ],
+  "typescript.tsdk": "node_modules/typescript/lib"
 }

@@ -28,7 +28,7 @@ export const NavItem = ({ href, label, external = false }: NavItemProps) => {
         </a>
       ) : (
         <Link href={href} className={classes}>
-          {label} {icon}
+          {label} {external ?? icon}
         </Link>
       )}
     </li>

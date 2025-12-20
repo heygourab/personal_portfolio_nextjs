@@ -19,7 +19,7 @@
     "@vercel/speed-insights": "^1.2.0",
     "install": "^0.13.0",
     "motion": "^12.19.1",
-    "next": "15.3.1",
+    "next": "15.3.8",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-rough-notation": "^1.0.5",
